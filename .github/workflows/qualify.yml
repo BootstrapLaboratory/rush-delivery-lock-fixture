@@ -1,0 +1,9 @@
+name: Qualify Rush Delivery candidate
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  qualify:
+    uses: BootstrapLaboratory/rush-delivery/.github/workflows/beta32-action-smoke.yml@db1c05ac75d22cf759d419e22b783c38e7bb7419
+    with:
+      framework_sha: db1c05ac75d22cf759d419e22b783c38e7bb7419
