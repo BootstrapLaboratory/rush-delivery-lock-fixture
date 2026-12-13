@@ -4,6 +4,6 @@ permissions:
   contents: read
 jobs:
   qualify:
-    uses: BootstrapLaboratory/rush-delivery/.github/workflows/beta32-action-smoke.yml@a150e91cd0683b39559a96a11211b05631eb20dc
+    uses: BootstrapLaboratory/rush-delivery/.github/workflows/beta32-action-smoke.yml@88c8e865c90d3211f14fbeadc7f96fbdff651022
     with:
-      framework_sha: a150e91cd0683b39559a96a11211b05631eb20dc
+      framework_sha: 88c8e865c90d3211f14fbeadc7f96fbdff651022
